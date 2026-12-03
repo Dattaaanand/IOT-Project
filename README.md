@@ -271,7 +271,11 @@ Restart Node-RED after changing `config.json`, because it reads the file at star
 
 Made by:
 Varshenee Thiruvenkatam
+
 Anabha N N
+
 Fayha Nazmine
+
 Dattanand U D
+
 Joeswin Anto
