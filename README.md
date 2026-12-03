@@ -267,3 +267,11 @@ Restart Node-RED after changing `config.json`, because it reads the file at star
 * Leak location is a heuristic (the dataset has no true leak position).
 * Water saved is reported in dataset flow units × seconds.
 * The public HiveMQ broker has no access control or encryption. Commands are signed, but telemetry is readable and could be forged, and the shared key is stored in the project files. A private HiveMQ Cloud cluster with TLS and passwords would fix this, but needs an account and changes to the broker settings on both sides.
+
+
+Made by:
+Varshenee Thiruvenkatam
+Anabha N N
+Fayha Nazmine
+Dattanand U D
+Joeswin Anto
